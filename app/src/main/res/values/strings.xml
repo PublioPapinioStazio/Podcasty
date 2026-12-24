@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Podcasty</string>
+    <string name="accessibility_service_description">Imposta in Spotify, su tutti i podcast della libreria, il filtro «Non terminati» e l\'ordinamento «Meno recenti». Agisce solo su Spotify e solo quando avvii la sequenza da Podcasty.</string>
+
+    <string name="intro">Imposta «Non terminati» e «Meno recenti» su tutti i podcast della tua libreria Spotify.</string>
+    <string name="service_off">Il servizio di accessibilità è spento. Accendilo per usare Podcasty.</string>
+    <string name="service_enable">Apri impostazioni di accessibilità</string>
+    <string name="start">Imposta i filtri</string>
+    <string name="start_hint">Non toccare il telefono durante la sequenza. Per fermarla, esci da Spotify.</string>
+    <string name="running">Sequenza in corso…</string>
+
+    <string name="error_running">Una sequenza è già in corso.</string>
+    <string name="error_no_spotify">Spotify non è installata.</string>
+    <string name="error_screen">Non riesco a tenere acceso lo schermo: la sequenza si fermerebbe a metà, quindi non parte.</string>
+
+    <string name="report_success">Tutto a posto</string>
+    <string name="report_problems">Completato con problemi</string>
+    <string name="report_stopped">Sequenza interrotta</string>
+    <string name="report_counts">Impostati ora: %1$d\nGià a posto: %2$d\nNon riusciti: %3$d</string>
+    <string name="report_failed_title">Podcast non riusciti</string>
+    <string name="report_failed_row">%1$s: %2$s</string>
+
+    <string name="stop_error">errore imprevisto.</string>
+    <string name="stop_service">il servizio di accessibilità è stato spento.</string>
+    <string name="stop_screen_off">lo schermo è stato spento.</string>
+    <string name="stop_away">sei uscito da Spotify.</string>
+    <string name="stop_no_launch">Spotify non si è aperta.</string>
+    <string name="stop_grid">la libreria è in modalità griglia. Passa alla modalità elenco e riprova.</string>
+    <string name="stop_library">la libreria di Spotify non è come previsto. Apri Spotify, controlla che sia in italiano e riprova.</string>
+    <string name="stop_failures">%1$d podcast falliti di fila.</string>
+
+    <string name="fail_timeout">tempo scaduto</string>
+    <string name="fail_not_opened">non si è aperto</string>
+    <string name="fail_wrong_page">si è aperta una pagina diversa</string>
+    <string name="fail_no_filters">la pagina non ha i filtri</string>
+    <string name="fail_no_sheet">il menu dei filtri non si è aperto</string>
+    <string name="fail_not_applied">il filtro non è stato applicato</string>
+    <string name="fail_not_reached">non raggiunto</string>
+</resources>

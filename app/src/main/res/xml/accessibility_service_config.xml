@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    packageNames: eventi solo da Spotify, l'unica app su cui il servizio agisce. Gli altri
+    servizi di accessibilità del telefono non ne risentono.
+
+    canPerformGestures è false di proposito: un tocco a coordinate è impossibile per
+    costruzione. Gli elementi si raggiungono solo per identificativo o per testo.
+
+    flagReportViewIds serve a leggere gli identificativi della pagina di un podcast.
+
+    flagRetrieveInteractiveWindows manca di proposito: costringe Android a tracciare tutte le
+    finestre e manda a ogni servizio di accessibilità anche gli eventi della barra di stato.
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagReportViewIds"
+    android:canPerformGestures="false"
+    android:canRetrieveWindowContent="true"
+    android:description="@string/accessibility_service_description"
+    android:notificationTimeout="100"
+    android:packageNames="com.spotify.music" />
